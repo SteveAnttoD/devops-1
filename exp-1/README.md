@@ -22,4 +22,19 @@ Register Number: URK24CS9005
 8. Merge
 
 ## Result
+## Feature Update
+
+This content was added using a separate Git branch.
+
+Branch Name: feature-update
+
+Purpose: To demonstrate Git branching.
+
+
+
+
+
+
+
+
 Git operations were successfully performed.
